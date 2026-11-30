@@ -18,7 +18,7 @@
 
 ### 💼 Work highlights
 
-**💉 Infusion Labels & Production Map, Unimed Oncology**
+**💉 Infusion Labels & Production Map, Unimed Oncologia**
 Full-stack system that replaced a manual, spreadsheet-based process at the oncology pharmacy: automated dilution calculations, infusion label generation and printing, and a real-time production map shared between teams. Integrated with a 20+ year legacy Oracle database, reusing existing users and access controls to protect patient data.
 `Java 21` `Spring` `JWT` `WebSocket` `Oracle` `PDF/Excel export`
 
