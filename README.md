@@ -1,33 +1,47 @@
-<h1 align="center">Olá, eu sou o Carlos 👋</h1>
-<p align="center"><b>Desenvolvedor Backend · Java & Spring Boot · Sistemas de Saúde</b></p>
+<p align="center"><b>Backend Developer · Java & Spring Boot · Healthcare Systems</b></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:SEU-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/carlos-alberto-41aa4b1b1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:carlosalbertojr0101@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
 
-### 🧭 Sobre mim
+### 🧭 About me
 
-- 🏥 Analista de Sistemas na **Unimed Vitória (ES)**, trabalhando com **Oracle SQL/PL-SQL** e o ERP hospitalar **Soul MV**
-- ⚙️ Em transição para **desenvolvimento backend**: microsserviços, mensageria e modelagem de domínio
-- 🚀 Já coloquei sistemas full stack em **produção** para clientes da área da saúde
-- 🎓 Engenharia de Software (Uninter) · Pós-graduações em TI · Formado em História
-- 🌱 Estudando agora: **DDD**, **arquitetura orientada a eventos** e **Go**
+- 🏥 Systems Analyst at **Unimed Vitória (ES, Brazil)**, working with **Oracle SQL/PL-SQL** and the **Soul MV** hospital ERP
+- ⚙️ Building backend services, event-driven systems and web applications for hospital workflows
+- 🚀 Shipped full-stack systems to **production** for healthcare clients
+- 🎓 Software Engineering (Uninter) · Postgraduate degrees in IT
 
 ---
 
-### 🛠️ Stack
+### 💼 Work highlights
+
+**💉 Infusion Labels & Production Map, Unimed Oncology**
+Full-stack system that replaced a manual, spreadsheet-based process at the oncology pharmacy: automated dilution calculations, infusion label generation and printing, and a real-time production map shared between teams. Integrated with a 20+ year legacy Oracle database, reusing existing users and access controls to protect patient data.
+`Java 21` `Spring` `JWT` `WebSocket` `Oracle` `PDF/Excel export`
+
+**📋 Therapeutic Plan Web App**
+Web application that turns therapeutic plans recorded in the hospital EHR into an interactive tool: the multidisciplinary team views each patient's plan, authorized nursing coordinators evaluate goals (achieved / not achieved / not applicable) with locked, auditable decisions, and a BI dashboard tracks goal achievement by unit.
+`Go` `TypeScript` `React` `PostgreSQL` `Oracle` `Docker`
+
+**🔗 Soul MV Integrations**
+Data extraction and clinical logic built on top of the Soul MV hospital ERP: queries feeding clinical forms and hospital accreditation (ONA) indicators, sepsis alert protocol rules, billing and inventory traceability reports, and occupancy/absenteeism tracking.
+`Oracle SQL` `PL/SQL` `Soul MV`
+
+---
+
+### 🛠️ Tech stack
 
 **Backend**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Camunda](https://img.shields.io/badge/Camunda-FC5D0D?style=flat-square&logo=camunda&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
-**Dados**
+**Data**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle_PL%2FSQL-F80000?style=flat-square&logo=oracle&logoColor=white)
 
@@ -43,22 +57,13 @@
 
 ---
 
-### 📌 Projetos em destaque
-
-| Projeto | O que é | Stack |
-|---|---|---|
-| [**approval-service**](https://github.com/camnj0/REPO) | Sistema distribuído de aprovações com microsserviços comunicando via eventos | Java · Spring Boot · Kafka · Docker |
-| [**financas**](https://github.com/camnj0/REPO) | App financeiro refatorado para DDD com modelos de domínio ricos | Java · Spring Boot · PostgreSQL |
-| [**EasyHealth**](https://github.com/camnj0/REPO) | Agendamento de consultas orquestrado por workflow BPMN | Spring Boot · Camunda 8/Zeebe · Angular |
-| [**spring-from-scratch**](https://github.com/camnj0/REPO) | Reescrevendo código Spring Boot sem o framework para entender o que ele faz por baixo | Java puro |
-| [**vita-game**](https://github.com/camnj0/REPO) | Jogo estilo The Sims para PS Vita | C++ · VitaSDK · vita2d |
-
-#### 🏭 Em produção (código privado de clientes)
-- **Clinic OS**: sistema de gestão clínica implantado em cliente real · Spring Boot · React · PostgreSQL · Docker
-- **Mapa de Produção / Rótulos de Infusão**: criação e impressão de rótulos de infusão e mapa de produção em tempo real para uma farmácia oncológica
-
----
+### 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=camnj0&layout=compact&theme=github_dark&hide_border=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=camnj0&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=camnj0&theme=github-dark-blue&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=camnj0&theme=github-compact&hide_border=true" width="100%"/>
 </p>
