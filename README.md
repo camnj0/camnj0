@@ -23,7 +23,7 @@ Full-stack system that replaced a manual, spreadsheet-based process at the oncol
 `Java 21` `Spring` `JWT` `WebSocket` `Oracle` `PDF/Excel export`
 
 **📋 Therapeutic Plan Web App**
-Web application that turns therapeutic plans recorded in the hospital EHR into an interactive tool: the multidisciplinary team views each patient's plan, authorized nursing coordinators evaluate goals (achieved / not achieved / not applicable) with locked, auditable decisions, and a BI dashboard tracks goal achievement by unit.
+Deployed web application that turns therapeutic plans recorded in the hospital EHR into an interactive tool: the multidisciplinary team views each patient's plan, authorized nursing coordinators evaluate goals (achieved / not achieved / not applicable) with locked, auditable decisions, and a BI dashboard tracks goal achievement by unit.
 `Go` `TypeScript` `React` `PostgreSQL` `Oracle` `Docker`
 
 **🔗 Soul MV Integrations**
@@ -60,10 +60,11 @@ Data extraction and clinical logic built on top of the Soul MV hospital ERP: que
 ### 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=camnj0&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" height="165"/>
   <img src="https://streak-stats.demolab.com?user=camnj0&theme=github-dark-blue&hide_border=true" height="165"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=camnj0&theme=github-compact&hide_border=true" width="100%"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/camnj0/camnj0/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/camnj0/camnj0/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/camnj0/camnj0/output/github-snake-dark.svg" />
+</picture>
